@@ -1,28 +1,24 @@
+## 📁 Project Structure
+
+```
 covid-analysis/
 │
 ├── README.md
 ├── covid_analysis.ipynb
-
-
-
-
+├── requirements.txt
+├── .gitignore
+│
 ├── datasets/
-│   ├── country_vaccination.csv
-    ├── cleaned_country_vaccination.csv
-    ├── owid-covid-data.csv
-
-
-	
-├── images/
-│   ├── Vaccine_usage.png
-│   ├── top10_countries.png
-│   ├── Global_Daily_Vaccinations.png
-│   ├── vaccination_progress_comparison.pn
-│── requirements.txt 
-
-
-
-
+│   ├── cleaned_country_vaccination.csv
+│   ├── country_vaccinations.csv
+│   └── population.csv
+│
+└── images/
+    ├── Global_Daily_Vaccinations.jpg
+    ├── Vaccine_usage.jpg
+    ├── top10_countriesby.jpg
+    └── vaccination_progress_comparison.jpg
+```
 # 🌍 COVID-19 Vaccination Data Analysis
 
 > A complete EDA project on the global COVID-19 vaccination dataset using Python.
@@ -135,6 +131,5 @@ Feel free to fork this repository and submit a pull request.
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-black?style=for-the-badge&logo=pandas)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 ---
