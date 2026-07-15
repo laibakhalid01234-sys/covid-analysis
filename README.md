@@ -2,18 +2,25 @@ covid-analysis/
 │
 ├── README.md
 ├── covid_analysis.ipynb
+
+
+
+
 ├── datasets/
 │   ├── country_vaccination.csv
     ├── cleaned_country_vaccination.csv
     ├── owid-covid-data.csv
-├── charts/
-│   ├── global_trend.png
+
+
+	
+├── images/
+│   ├── Vaccine_usage.png
 │   ├── top10_countries.png
-│   ├── continent_analysis.png
-│   ├── vaccine_usage.png
-│   └── latest_vaccinations.png
-│
-└── requirements.txt
+│   ├── Global_Daily_Vaccinations.png
+│   ├── vaccination_progress_comparison.pn
+│── requirements.txt 
+
+
 
 
 # 🌍 COVID-19 Vaccination Data Analysis
@@ -59,7 +66,7 @@ Contains information such as:
 ---
 **cleaned_country_vaccination.csv**
 
-**owid-covid-analysis.csv**
+**population.csv**
 used to extract population col at the time of covid through merging 
 
 ## 🛠 Technologies Used
